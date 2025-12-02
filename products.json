@@ -1,0 +1,156 @@
+[
+    {
+        "product_id": 100,
+        "product_name": "Product 100",
+        "category": "Clothing",
+        "price": 80.9,
+        "supplier": {
+            "name": "Supplier 2",
+            "id": 502,
+            "contact_info": {
+                "phone": "+1-555-4891",
+                "email": "supplier100@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 101,
+        "product_name": "Product 101",
+        "category": "Electronics",
+        "price": 65.05,
+        "supplier": {
+            "name": "Supplier 4",
+            "id": 504,
+            "contact_info": {
+                "phone": "+1-555-6933",
+                "email": "supplier101@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 102,
+        "product_name": "Product 102",
+        "category": "Clothing",
+        "price": 36.65,
+        "supplier": {
+            "name": "Supplier 4",
+            "id": 504,
+            "contact_info": {
+                "phone": "+1-555-8888",
+                "email": "supplier102@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 103,
+        "product_name": "Product 103",
+        "category": "Clothing",
+        "price": 24.05,
+        "supplier": {
+            "name": "Supplier 4",
+            "id": 504,
+            "contact_info": {
+                "phone": "+1-555-8892",
+                "email": "supplier103@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 104,
+        "product_name": "Product 104",
+        "category": "Clothing",
+        "price": 40.95,
+        "supplier": {
+            "name": "Supplier 5",
+            "id": 505,
+            "contact_info": {
+                "phone": "+1-555-4841",
+                "email": "supplier104@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 105,
+        "product_name": "Product 105",
+        "category": "Home",
+        "price": 90.77,
+        "supplier": {
+            "name": "Supplier 2",
+            "id": 502,
+            "contact_info": {
+                "phone": "+1-555-1593",
+                "email": "supplier105@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 106,
+        "product_name": "Product 106",
+        "category": "Electronics",
+        "price": 90.67,
+        "supplier": {
+            "name": "Supplier 4",
+            "id": 504,
+            "contact_info": {
+                "phone": "+1-555-2352",
+                "email": "supplier106@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 107,
+        "product_name": "Product 107",
+        "category": "Electronics",
+        "price": 87.89,
+        "supplier": {
+            "name": "Supplier 3",
+            "id": 503,
+            "contact_info": {
+                "phone": "+1-555-6319",
+                "email": "supplier107@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 108,
+        "product_name": "Product 108",
+        "category": "Beauty",
+        "price": 82.02,
+        "supplier": {
+            "name": "Supplier 1",
+            "id": 501,
+            "contact_info": {
+                "phone": "+1-555-4967",
+                "email": "supplier108@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 109,
+        "product_name": "Product 109",
+        "category": "Beauty",
+        "price": 77.62,
+        "supplier": {
+            "name": "Supplier 5",
+            "id": 505,
+            "contact_info": {
+                "phone": "+1-555-1751",
+                "email": "supplier109@example.com"
+            }
+        }
+    },
+    {
+        "product_id": 110,
+        "product_name": "Product 110",
+        "category": "Beauty",
+        "price": 68.07,
+        "supplier": {
+            "name": "Supplier 1",
+            "id": 501,
+            "contact_info": {
+                "phone": "+1-555-9849",
+                "email": "supplier110@example.com"
+            }
+        }
+    }
+]
